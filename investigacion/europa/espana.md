@@ -338,6 +338,20 @@ Candidatas a documentar:
 
 Cambios hechos por la actualización automática diaria, del más reciente al más antiguo.
 
+- 2026-12-04 · dato `ipv-anual`: +12,2 % (2.º trimestre de 2026) → +11,9 % (3.º trimestre de 2026). Fuente: `ine-ipv`.
+- 2026-12-04 · dato `ipv-trimestral`: +3,4 % (2.º trimestre de 2026) → +2,7 % (3.º trimestre de 2026). Fuente: `ine-ipv`.
+- 2026-12-04 · dato `ipv-anual-nueva`: +7,4 % (2.º trimestre de 2026) → +10,4 % (3.º trimestre de 2026). Fuente: `ine-ipv`.
+- 2026-12-04 · dato `ipv-anual-usada`: +12,9 % (2.º trimestre de 2026) → +12,1 % (3.º trimestre de 2026). Fuente: `ine-ipv`.
+- 2026-12-04 · dato `ipv-nominal-max-2007`: +31,7 % (2.º trimestre de 2026) → +35,2 % (3.º trimestre de 2026). Fuente: `ine-ipv`.
+- 2026-12-04 · dato `ipv-real-max-2007`: −10,6 % (2.º trimestre de 2026) → −9,4 % (3.º trimestre de 2026). Fuente: `ine-ipv`.
+- 2026-12-04 · dato `ipv-anual-madrid`: +12,9 % (2.º trimestre de 2026) → +11,7 % (3.º trimestre de 2026). Fuente: `ine-ipv`.
+- 2026-12-04 · dato `ipv-anual-cataluna`: +10,1 % (2.º trimestre de 2026) → +10,0 % (3.º trimestre de 2026). Fuente: `ine-ipv`.
+- 2026-12-04 · dato `ipv-anual-balears`: +13,7 % (2.º trimestre de 2026) → +10,5 % (3.º trimestre de 2026). Fuente: `ine-ipv`.
+- 2026-12-04 · dato `ipv-anual-canarias`: +11,0 % (2.º trimestre de 2026) → +11,9 % (3.º trimestre de 2026). Fuente: `ine-ipv`.
+- 2026-12-04 · dato `ipv-anual-valenciana`: +13,0 % (2.º trimestre de 2026) → +12,8 % (3.º trimestre de 2026). Fuente: `ine-ipv`.
+- 2026-12-04 · dato `ipv-anual-andalucia`: +11,9 % (2.º trimestre de 2026) → +12,5 % (3.º trimestre de 2026). Fuente: `ine-ipv`.
+- 2026-12-04 · dato `ipv-anual-pais-vasco`: +10,0 % (2.º trimestre de 2026) → +9,2 % (3.º trimestre de 2026). Fuente: `ine-ipv`.
+- 2026-12-04 · dato `ipv-anual-navarra`: +9,5 % (2.º trimestre de 2026) → +9,5 % (3.º trimestre de 2026). Fuente: `ine-ipv`.
 - 2026-11-27 · dato `ipc-anual`: 4,9 % (octubre de 2026) → 4,1 % (noviembre de 2026). Fuente: `ine-ipc`.
 - 2026-11-25 · dato `hipotecas-numero`: 33.841 (agosto de 2026) → 46.469 (septiembre de 2026). Fuente: `ine-hipotecas`.
 - 2026-11-25 · dato `hipotecas-tipo`: 3,08 % (agosto de 2026) → 3,05 % (septiembre de 2026). Fuente: `ine-hipotecas`.

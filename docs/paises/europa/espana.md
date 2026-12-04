@@ -1,7 +1,7 @@
 ---
 title: España
 summary: Precios de compra por encima del máximo nominal de 2007, un tercio de los hogares no propietarios en sobreesfuerzo y una oferta que crece menos que los hogares, con elecciones convocadas tras la derogación de dos decretos de vivienda.
-last_updated: 2026-11-27
+last_updated: 2026-12-04
 sources:
   - id: moncloa-elecciones
     title: "La Moncloa — Pedro Sánchez anuncia la convocatoria de elecciones generales para el 29 de noviembre"
@@ -237,99 +237,99 @@ sources:
     date: "29 de abril de 2026"
 datos:
   ipv-anual:
-    valor: 12.2
-    periodo: 2.º trimestre de 2026
+    valor: 11.9
+    periodo: 3.º trimestre de 2026
     fuente: ine-ipv
     unidad: "%"
     decimales: 1
     signo: true
   ipv-trimestral:
-    valor: 3.4
-    periodo: 2.º trimestre de 2026
+    valor: 2.7
+    periodo: 3.º trimestre de 2026
     fuente: ine-ipv
     unidad: "%"
     decimales: 1
     signo: true
   ipv-anual-nueva:
-    valor: 7.4
-    periodo: 2.º trimestre de 2026
+    valor: 10.4
+    periodo: 3.º trimestre de 2026
     fuente: ine-ipv
     unidad: "%"
     decimales: 1
     signo: true
   ipv-anual-usada:
-    valor: 12.9
-    periodo: 2.º trimestre de 2026
+    valor: 12.1
+    periodo: 3.º trimestre de 2026
     fuente: ine-ipv
     unidad: "%"
     decimales: 1
     signo: true
   ipv-nominal-max-2007:
-    valor: 31.7
-    periodo: 2.º trimestre de 2026
+    valor: 35.2
+    periodo: 3.º trimestre de 2026
     fuente: ine-ipv
     unidad: "%"
     decimales: 1
     signo: true
   ipv-real-max-2007:
-    valor: -10.6
-    periodo: 2.º trimestre de 2026
+    valor: -9.4
+    periodo: 3.º trimestre de 2026
     fuente: ine-ipv
     unidad: "%"
     decimales: 1
     signo: true
   ipv-anual-madrid:
-    valor: 12.9
-    periodo: 2.º trimestre de 2026
+    valor: 11.7
+    periodo: 3.º trimestre de 2026
     fuente: ine-ipv
     unidad: "%"
     decimales: 1
     signo: true
   ipv-anual-cataluna:
-    valor: 10.1
-    periodo: 2.º trimestre de 2026
+    valor: 10
+    periodo: 3.º trimestre de 2026
     fuente: ine-ipv
     unidad: "%"
     decimales: 1
     signo: true
   ipv-anual-balears:
-    valor: 13.7
-    periodo: 2.º trimestre de 2026
+    valor: 10.5
+    periodo: 3.º trimestre de 2026
     fuente: ine-ipv
     unidad: "%"
     decimales: 1
     signo: true
   ipv-anual-canarias:
-    valor: 11
-    periodo: 2.º trimestre de 2026
+    valor: 11.9
+    periodo: 3.º trimestre de 2026
     fuente: ine-ipv
     unidad: "%"
     decimales: 1
     signo: true
   ipv-anual-valenciana:
-    valor: 13
-    periodo: 2.º trimestre de 2026
+    valor: 12.8
+    periodo: 3.º trimestre de 2026
     fuente: ine-ipv
     unidad: "%"
     decimales: 1
     signo: true
   ipv-anual-andalucia:
-    valor: 11.9
-    periodo: 2.º trimestre de 2026
+    valor: 12.5
+    periodo: 3.º trimestre de 2026
     fuente: ine-ipv
     unidad: "%"
     decimales: 1
     signo: true
   ipv-anual-pais-vasco:
-    valor: 10
-    periodo: 2.º trimestre de 2026
+    valor: 9.2
+    periodo: 3.º trimestre de 2026
     fuente: ine-ipv
     unidad: "%"
     decimales: 1
     signo: true
   ipv-anual-navarra:
     valor: 9.5
-    periodo: 2.º trimestre de 2026
+    periodo: 3.º trimestre de 2026
     fuente: ine-ipv
     unidad: "%"
     decimales: 1
