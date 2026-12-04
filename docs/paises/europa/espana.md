@@ -107,6 +107,10 @@ sources:
     title: "INE — Estadística Continua de Población"
     url: https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736177095&idp=1254735572981
     date: "1 de julio de 2026"
+  - id: bde-ief-otono-2026
+    title: "Banco de España — Informe de Estabilidad Financiera. Otoño 2026"
+    url: https://www.bde.es/f/webbe/Secciones/Publicaciones/InformesBoletinesRevistas/InformesEstabilidadFinancera/26/IEF_Otono2026.pdf
+    date: "3 de diciembre de 2026"
   - id: ine-etdp
     title: "INE — Estadística de Transmisiones de Derechos de la Propiedad"
     url: https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736171438&idp=1254735576606
@@ -729,7 +733,7 @@ A la demanda residencial se suma una demanda no residencial:
 
 ### Cuánto se construye
 
-En 2025 se terminaron unas 92.000 viviendas, un 9 % menos que el año anterior. Las iniciadas y los visados rondaron las 140.000<Cite id="bde-ia-2025" />. Entre las viviendas protegidas se terminaron 11.000 y se iniciaron 15.500. Son más que la media anual de 2015-2024, unas 9.000, y menos que las 62.000 anuales de los años noventa<Cite id="bde-ia-2025" />.
+En 2025 se terminaron unas 92.000 viviendas, un 9 % menos que el año anterior. Las iniciadas y los visados rondaron las 140.000<Cite id="bde-ia-2025" />. Entre las viviendas protegidas se terminaron 11.000 y se iniciaron 15.500. Son más que la media anual de 2015-2024, unas 9.000, y menos que las 62.000 anuales de los años noventa<Cite id="bde-ia-2025" />. En el primer semestre de 2026, las viviendas protegidas fueron el 17 % de las iniciadas, frente al 11 % en 2025<Cite id="bde-ief-otono-2026" />.
 
 El Banco de España calcula un déficit acumulado de unas 750.000 viviendas entre 2021 y 2025, el 3,7 % de los hogares. Lo obtiene restando a las viviendas terminadas el aumento neto de hogares. Más de la mitad de ese déficit (52,5 %) se concentra en seis provincias: Madrid, Barcelona, Alicante, Valencia, Murcia y Málaga<Cite id="bde-ia-2025" />. Una parte de la demanda se ha cubierto con viviendas ya existentes. Entre 2021 y 2025 el uso residencial del parque aumentó en 1,2 millones de viviendas, y al menos el 60 % de ellas procedía de viviendas que antes tenían otros usos, como segundas residencias o viviendas desocupadas<Cite id="bde-ia-2025" />.
 
@@ -758,6 +762,8 @@ La rehabilitación tampoco ha despegado. En 2025 se visaron obras de rehabilitac
 
 Con su propio cálculo, el Banco de España situaba los precios reales del primer trimestre de 2026 un 12,2 % por debajo del máximo de 2007<Cite id="bde-ia-2025" />. Desde 2014, la renta disponible real de los hogares creció un 15 % (un 5,5 % por habitante), bastante menos que los precios<Cite id="bde-ia-2025" />.
 
+En el segundo trimestre de 2026, según el Banco de España, los precios de compraventa crecieron un 12,2 % interanual en términos nominales y un 8,7 % en términos reales. En su Informe de Estabilidad Financiera de otoño de 2026 sitúa los precios por encima de su tendencia a largo plazo y de los niveles compatibles con su relación histórica con la renta y los tipos de interés. Aun así, considera que los riesgos para la estabilidad financiera de origen inmobiliario siguen contenidos, en parte por la buena situación financiera de los hogares y porque los criterios de concesión de hipotecas se mantienen estables<Cite id="bde-ief-otono-2026" />.
+
 Las diferencias territoriales son grandes:
 
 | Comunidad | Precio, variación interanual | Valor tasado de la vivienda libre |
@@ -775,7 +781,7 @@ Periodo: <Dato id="ipv-anual" periodo />. En Illes Balears, el valor tasado es e
 
 ### Compraventas
 
-El INE registró 711.543 compraventas de vivienda en 2025. De ellas, 154.332 fueron de vivienda nueva y 48.204 de vivienda protegida. En los últimos doce meses con datos (<Dato id="compraventas-12m" periodo />) se registraron <Dato id="compraventas-12m" />, con una variación del <Dato id="compraventas-12m-variacion" /> respecto a los doce meses anteriores<Cite id="ine-etdp" />. El INE cuenta las operaciones cuando se inscriben en el Registro de la Propiedad, no cuando se firman. Por eso el Banco de España, que usa datos notariales, da una cifra algo mayor: más de 750.000 en 2025<Cite id="bde-ia-2025" />.
+El INE registró 711.543 compraventas de vivienda en 2025. De ellas, 154.332 fueron de vivienda nueva y 48.204 de vivienda protegida. En los últimos doce meses con datos (<Dato id="compraventas-12m" periodo />) se registraron <Dato id="compraventas-12m" />, con una variación del <Dato id="compraventas-12m-variacion" /> respecto a los doce meses anteriores<Cite id="ine-etdp" />. El INE cuenta las operaciones cuando se inscriben en el Registro de la Propiedad, no cuando se firman. Por eso el Banco de España, que usa datos notariales, da una cifra algo mayor: más de 750.000 en 2025<Cite id="bde-ia-2025" />. Según el Banco de España, las compraventas sumaron cerca de 715.000 entre septiembre de 2025 y agosto de 2026, un 5 % menos que un año antes, y el 90 % de las del primer semestre de 2026 fueron de vivienda usada<Cite id="bde-ief-otono-2026" />.
 
 ### Quién compra y para qué
 
@@ -790,7 +796,7 @@ La ayuda familiar ha ganado peso. En 2025 se registraron 30.500 donaciones de vi
 
 ### Financiación
 
-En <Dato id="hipotecas-numero" periodo /> se firmaron <Dato id="hipotecas-numero" /> hipotecas sobre vivienda, con un tipo de interés medio inicial del <Dato id="hipotecas-tipo" />. El <Dato id="hipotecas-fijo" /> era a tipo fijo y el plazo medio, de <Dato id="hipotecas-plazo" /><Cite id="ine-hipotecas" />. Para el conjunto de 2025, el Banco de España calcula un tipo efectivo medio del 2,75 % y una financiación media del 66,4 % del valor de la vivienda ([LTV](#g-ltv)). También señala que los tipos han vuelto a subir en 2026<Cite id="bde-ia-2025" />. En 2025 solo el 52 % de las compras se financió con hipoteca, frente al 70 % del máximo de 2007<Cite id="bde-ia-2025" />.
+En <Dato id="hipotecas-numero" periodo /> se firmaron <Dato id="hipotecas-numero" /> hipotecas sobre vivienda, con un tipo de interés medio inicial del <Dato id="hipotecas-tipo" />. El <Dato id="hipotecas-fijo" /> era a tipo fijo y el plazo medio, de <Dato id="hipotecas-plazo" /><Cite id="ine-hipotecas" />. Para el conjunto de 2025, el Banco de España calcula un tipo efectivo medio del 2,75 % y una financiación media del 66,4 % del valor de la vivienda ([LTV](#g-ltv)). También señala que los tipos han vuelto a subir en 2026<Cite id="bde-ia-2025" />. En 2025 solo el 52 % de las compras se financió con hipoteca, frente al 70 % del máximo de 2007<Cite id="bde-ia-2025" />. En el primer semestre de 2026, el volumen de nuevas hipotecas para comprar vivienda creció un 5,7 % interanual, frente al 26,9 % de 2025<Cite id="bde-ief-otono-2026" />.
 
 La política monetaria no la decide España, sino el Banco Central Europeo.
 

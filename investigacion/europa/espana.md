@@ -279,6 +279,12 @@ Un registro por cifra que aparezca en el documento público. `Fuente` es el `id`
 | Política | Casa 47: viviendas y suelos de la Sareb incorporados; condiciones del alquiler | 40.000 viviendas y 2.400 suelos (potencial de 55.000); contratos de hasta 75 años; renta ≤30 % de la renta media; inquilinos con rentas de 2 a 7,5 veces el IPREM | 2026 | bde-ia-2025 | p. 179 | 2026-10-05 | verificado (vía BdE) |
 | Política | MRR: viviendas de alquiler social y asequible en suelo público; préstamos ICO; Fondo España Crece | 1.200 millones (unas 20.000 viviendas); 4.000 millones más 2.000 en avales (40.000-45.000 viviendas); hasta 23.000 millones (15.000 viviendas al año) | 2025-2026 | bde-ia-2025 | p. 178-179 | 2026-10-05 | verificado (vía BdE) |
 | Política | Evaluación de la regulación de precios en Cataluña (2020-2021) | Jofre-Monseny, Martínez-Mazza y Segú (2023): reducción del alquiler del 4-6 % sin efecto a corto plazo sobre la oferta. Monràs y García-Montalvo (2022): bajó el alquiler medio por los precios superiores a la referencia, pero subieron los inferiores | 2020-2021 | bde-ia-2025 | p. 185, nota 93. Leer los originales antes de publicar | 2026-10-05 | fuente secundaria (leer los originales) |
+| Compra | Precio de compraventa, variación interanual (BdE) | +12,2 % nominal; +8,7 % real | 2T 2026 | bde-ief-otono-2026 | IEF otoño 2026, sección 1.5, p. 18 | 2026-12-04 | verificado |
+| Compra | Valoración de los precios (BdE) | Por encima de su tendencia a largo plazo y de los niveles compatibles con su relación histórica con la renta y los tipos de interés; riesgos sistémicos de origen inmobiliario «contenidos» | 2T 2026 | bde-ief-otono-2026 | IEF otoño 2026, sección 1.5, p. 21 | 2026-12-04 | verificado |
+| Compra | Compraventas de vivienda (BdE) | Cerca de 715.000; −5 % interanual | sep 2025-ago 2026 | bde-ief-otono-2026 | IEF otoño 2026, sección 1.5, p. 18 | 2026-12-04 | verificado |
+| Compra | Compraventas de vivienda usada | 90 % del total | 1S 2026 | bde-ief-otono-2026 | IEF otoño 2026, sección 1.5, p. 18 | 2026-12-04 | verificado |
+| Compra | Volumen de nuevas hipotecas para adquisición de vivienda, variación interanual | +5,7 % (2025: +26,9 %) | 1S 2026 | bde-ief-otono-2026 | IEF otoño 2026, sección 1.5, p. 19 | 2026-12-04 | verificado |
+| Oferta | Vivienda protegida sobre viviendas iniciadas | 17 % (2025: 11 %) | 1S 2026 | bde-ief-otono-2026 | IEF otoño 2026, sección 1.5, p. 18 | 2026-12-04 | verificado |
 
 ## Normas
 
@@ -338,6 +344,7 @@ Candidatas a documentar:
 
 Cambios hechos por la actualización automática diaria, del más reciente al más antiguo.
 
+- 2026-12-04 · Banco de España, Informe de Estabilidad Financiera de otoño de 2026 (nueva publicación) · Añadidos en Compra (precios nominales y reales del 2T 2026 y valoración de los precios; compraventas de sep 2025-ago 2026 y peso de la vivienda usada; crecimiento de las nuevas hipotecas en 1S 2026) y en Oferta (peso de la vivienda protegida en las iniciadas). Fuente nueva `bde-ief-otono-2026`.
 - 2026-12-04 · dato `ipv-anual`: +12,2 % (2.º trimestre de 2026) → +11,9 % (3.º trimestre de 2026). Fuente: `ine-ipv`.
 - 2026-12-04 · dato `ipv-trimestral`: +3,4 % (2.º trimestre de 2026) → +2,7 % (3.º trimestre de 2026). Fuente: `ine-ipv`.
 - 2026-12-04 · dato `ipv-anual-nueva`: +7,4 % (2.º trimestre de 2026) → +10,4 % (3.º trimestre de 2026). Fuente: `ine-ipv`.
