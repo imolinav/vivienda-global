@@ -406,13 +406,13 @@ datos:
     unidad: €/m²
     decimales: 0
   compraventas-12m:
-    valor: 692179
-    periodo: octubre de 2025 a septiembre de 2026
+    valor: 677129
+    periodo: noviembre de 2025 a octubre de 2026
     fuente: ine-etdp
     decimales: 0
   compraventas-12m-variacion:
-    valor: -2
-    periodo: octubre de 2025 a septiembre de 2026
+    valor: -3.8
+    periodo: noviembre de 2025 a octubre de 2026
     fuente: ine-etdp
     unidad: "%"
     decimales: 1

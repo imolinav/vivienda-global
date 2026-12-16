@@ -344,6 +344,8 @@ Candidatas a documentar:
 
 Cambios hechos por la actualización automática diaria, del más reciente al más antiguo.
 
+- 2026-12-16 · dato `compraventas-12m`: 692.179 (octubre de 2025 a septiembre de 2026) → 677.129 (noviembre de 2025 a octubre de 2026). Fuente: `ine-etdp`.
+- 2026-12-16 · dato `compraventas-12m-variacion`: −2,0 % (octubre de 2025 a septiembre de 2026) → −3,8 % (noviembre de 2025 a octubre de 2026). Fuente: `ine-etdp`.
 - 2026-12-16 · dato `irav`: 2,57 % (octubre de 2026) → 2,32 % (noviembre de 2026). Fuente: `ine-irav`.
 - 2026-12-16 · dato `ipc-anual`: 4,1 % (noviembre de 2026) → 4,0 % (noviembre de 2026). Fuente: `ine-ipc`.
 - 2026-12-16 · dato `ipc-alquiler-anual`: 2,6 % (octubre de 2026) → 2,6 % (noviembre de 2026). Fuente: `ine-ipc`.
