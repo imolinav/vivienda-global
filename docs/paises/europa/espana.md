@@ -1,7 +1,7 @@
 ---
 title: España
 summary: Precios de compra por encima del máximo nominal de 2007, un tercio de los hogares no propietarios en sobreesfuerzo y una oferta que crece menos que los hogares, con elecciones convocadas tras la derogación de dos decretos de vivienda.
-last_updated: 2026-12-04
+last_updated: 2026-12-16
 sources:
   - id: moncloa-elecciones
     title: "La Moncloa — Pedro Sánchez anuncia la convocatoria de elecciones generales para el 29 de noviembre"
@@ -441,20 +441,20 @@ datos:
     unidad: años
     decimales: 0
   irav:
-    valor: 2.57
-    periodo: octubre de 2026
+    valor: 2.32
+    periodo: noviembre de 2026
     fuente: ine-irav
     unidad: "%"
     decimales: 2
   ipc-anual:
-    valor: 4.1
+    valor: 4
     periodo: noviembre de 2026
     fuente: ine-ipc
     unidad: "%"
     decimales: 1
   ipc-alquiler-anual:
     valor: 2.6
-    periodo: octubre de 2026
+    periodo: noviembre de 2026
     fuente: ine-ipc
     unidad: "%"
     decimales: 1

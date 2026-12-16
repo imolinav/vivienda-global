@@ -344,6 +344,9 @@ Candidatas a documentar:
 
 Cambios hechos por la actualización automática diaria, del más reciente al más antiguo.
 
+- 2026-12-16 · dato `irav`: 2,57 % (octubre de 2026) → 2,32 % (noviembre de 2026). Fuente: `ine-irav`.
+- 2026-12-16 · dato `ipc-anual`: 4,1 % (noviembre de 2026) → 4,0 % (noviembre de 2026). Fuente: `ine-ipc`.
+- 2026-12-16 · dato `ipc-alquiler-anual`: 2,6 % (octubre de 2026) → 2,6 % (noviembre de 2026). Fuente: `ine-ipc`.
 - 2026-12-04 · Banco de España, Informe de Estabilidad Financiera de otoño de 2026 (nueva publicación) · Añadidos en Compra (precios nominales y reales del 2T 2026 y valoración de los precios; compraventas de sep 2025-ago 2026 y peso de la vivienda usada; crecimiento de las nuevas hipotecas en 1S 2026) y en Oferta (peso de la vivienda protegida en las iniciadas). Fuente nueva `bde-ief-otono-2026`.
 - 2026-12-04 · dato `ipv-anual`: +12,2 % (2.º trimestre de 2026) → +11,9 % (3.º trimestre de 2026). Fuente: `ine-ipv`.
 - 2026-12-04 · dato `ipv-trimestral`: +3,4 % (2.º trimestre de 2026) → +2,7 % (3.º trimestre de 2026). Fuente: `ine-ipv`.
