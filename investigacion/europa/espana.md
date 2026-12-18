@@ -344,6 +344,10 @@ Candidatas a documentar:
 
 Cambios hechos por la actualización automática diaria, del más reciente al más antiguo.
 
+- 2026-12-18 · dato `hipotecas-numero`: 46.469 (septiembre de 2026) → 41.626 (octubre de 2026). Fuente: `ine-hipotecas`.
+- 2026-12-18 · dato `hipotecas-tipo`: 3,05 % (septiembre de 2026) → 3,03 % (octubre de 2026). Fuente: `ine-hipotecas`.
+- 2026-12-18 · dato `hipotecas-fijo`: 62,5 % (septiembre de 2026) → 64,2 % (octubre de 2026). Fuente: `ine-hipotecas`.
+- 2026-12-18 · dato `hipotecas-plazo`: 25 años (septiembre de 2026) → 25 años (octubre de 2026). Fuente: `ine-hipotecas`.
 - 2026-12-16 · dato `compraventas-12m`: 692.179 (octubre de 2025 a septiembre de 2026) → 677.129 (noviembre de 2025 a octubre de 2026). Fuente: `ine-etdp`.
 - 2026-12-16 · dato `compraventas-12m-variacion`: −2,0 % (octubre de 2025 a septiembre de 2026) → −3,8 % (noviembre de 2025 a octubre de 2026). Fuente: `ine-etdp`.
 - 2026-12-16 · dato `irav`: 2,57 % (octubre de 2026) → 2,32 % (noviembre de 2026). Fuente: `ine-irav`.

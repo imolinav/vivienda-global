@@ -1,7 +1,7 @@
 ---
 title: España
 summary: Precios de compra por encima del máximo nominal de 2007, un tercio de los hogares no propietarios en sobreesfuerzo y una oferta que crece menos que los hogares, con elecciones convocadas tras la derogación de dos decretos de vivienda.
-last_updated: 2026-12-16
+last_updated: 2026-12-18
 sources:
   - id: moncloa-elecciones
     title: "La Moncloa — Pedro Sánchez anuncia la convocatoria de elecciones generales para el 29 de noviembre"
@@ -418,25 +418,25 @@ datos:
     decimales: 1
     signo: true
   hipotecas-numero:
-    valor: 46469
-    periodo: septiembre de 2026
+    valor: 41626
+    periodo: octubre de 2026
     fuente: ine-hipotecas
     decimales: 0
   hipotecas-tipo:
-    valor: 3.05
-    periodo: septiembre de 2026
+    valor: 3.03
+    periodo: octubre de 2026
     fuente: ine-hipotecas
     unidad: "%"
     decimales: 2
   hipotecas-fijo:
-    valor: 62.5
-    periodo: septiembre de 2026
+    valor: 64.2
+    periodo: octubre de 2026
     fuente: ine-hipotecas
     unidad: "%"
     decimales: 1
   hipotecas-plazo:
     valor: 25
-    periodo: septiembre de 2026
+    periodo: octubre de 2026
     fuente: ine-hipotecas
     unidad: años
     decimales: 0
