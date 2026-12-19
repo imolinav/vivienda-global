@@ -1,8 +1,6 @@
 {
   "fallos": {
-    "boe": 73,
-    "consolidadas": 1,
-    "paginas": 1
+    "boe": 74
   },
   "boe": {
     "ultimaFecha": "desde_boe = 2026-09-28"
