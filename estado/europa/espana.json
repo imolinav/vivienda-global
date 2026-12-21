@@ -1,6 +1,17 @@
 {
   "fallos": {
-    "boe": 75
+    "boe": 76,
+    "dato:valor-tasado": 1,
+    "dato:valor-tasado-anual": 1,
+    "dato:valor-tasado-madrid": 1,
+    "dato:valor-tasado-cataluna": 1,
+    "dato:valor-tasado-balears": 1,
+    "dato:valor-tasado-canarias": 1,
+    "dato:valor-tasado-valenciana": 1,
+    "dato:valor-tasado-andalucia": 1,
+    "dato:valor-tasado-pais-vasco": 1,
+    "dato:valor-tasado-navarra": 1,
+    "dato:valor-tasado-extremadura": 1
   },
   "boe": {
     "ultimaFecha": "desde_boe = 2026-09-28"
@@ -93,6 +104,7 @@
       "https://www.poderjudicial.es/stfls/ESTADISTICA/FICHEROS/Crisis/Datos%20sobre%20el%20efecto%20de%20la%20crisis%20en%20los%20juzgados%20de%20lo%20mercantil%201T%202021.xlsx"
     ],
     "https://www.cis.es/avance-de-resultados": [
+      "https://www.cis.es/es/estudios/barometro-de-noviembre-2026",
       "https://www.cis.es/es/estudios/barometro-de-octubre-2026",
       "https://www.cis.es/es/estudios/barometro-de-septiembre-2026",
       "https://www.cis.es/es/estudios/barometro-de-julio-2026",
