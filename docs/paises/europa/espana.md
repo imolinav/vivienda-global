@@ -1,7 +1,7 @@
 ---
 title: España
 summary: Precios de compra por encima del máximo nominal de 2007, un tercio de los hogares no propietarios en sobreesfuerzo y una oferta que crece menos que los hogares, con elecciones convocadas tras la derogación de dos decretos de vivienda.
-last_updated: 2026-12-21
+last_updated: 2026-12-22
 sources:
   - id: moncloa-elecciones
     title: "La Moncloa — Pedro Sánchez anuncia la convocatoria de elecciones generales para el 29 de noviembre"
@@ -79,6 +79,14 @@ sources:
     title: "Wikipedia — Anexo: Presidencias autonómicas españolas (fuente secundaria)"
     url: https://es.wikipedia.org/wiki/Anexo:Presidencias_auton%C3%B3micas_espa%C3%B1olas
     date: "octubre de 2026"
+  - id: cis-barometro-vivienda-2026-ficha
+    title: "CIS — Barómetro de Vivienda 2026 (estudio 3532), ficha del estudio"
+    url: https://www.cis.es/es/estudios/barometro-de-vivienda-2026
+    date: "21 de diciembre de 2026"
+  - id: cis-barometro-vivienda-2026
+    title: "CIS — Barómetro de Vivienda 2026 (estudio 3532), distribuciones marginales"
+    url: https://www.cis.es/documents/20117/14325823/es3532mar.pdf
+    date: "junio de 2026"
   - id: boe-rdl-26-2026
     title: "BOE — Real Decreto-ley 26/2026, de 29 de septiembre, de medidas urgentes para la protección de la función social de la vivienda y la ampliación de la oferta de vivienda asequible"
     url: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20266
@@ -674,6 +682,8 @@ Las comunidades con tratamiento propio en este documento están gobernadas por p
 ### La vivienda en la agenda pública
 
 En el barómetro del CIS de noviembre de 2026 (trabajo de campo del 10 al 17 de noviembre), la vivienda fue el problema más citado. La mencionó el 59,5 % de los encuestados entre los tres principales problemas del país, y el 33,3 % en primer lugar. Le siguieron la crisis económica (24,7 %) y la calidad del empleo (23,9 %)<Cite id="cis-barometro-3587" />.
+
+El 21 de diciembre de 2026 el CIS publicó el Barómetro de Vivienda 2026 (estudio 3532), una encuesta monográfica encargada por el Ministerio de Vivienda y Agenda Urbana, con trabajo de campo en junio de 2026 y 6.019 entrevistas<Cite id="cis-barometro-vivienda-2026-ficha" /><Cite id="cis-barometro-vivienda-2026" />. Al 51,6 % de los encuestados la situación de la vivienda en España le preocupa «mucho», y al 35,4 %, «bastante»; el 41,6 % dice que le está perjudicando personalmente. El 76,3 % cree que el Estado debe intervenir en el mercado «tanto como sea necesario para garantizar el acceso de todos a la vivienda», frente al 18,8 % que opina que no debe interferir en la oferta y la demanda. El 91,4 % considera que las administraciones deberían construir más viviendas públicas. Entre las medidas por las que se preguntó, el 70,6 % se declara a favor de congelar los precios del alquiler durante dos años, el 75,6 % de limitar los pisos turísticos y el 85,7 % de dar más garantías a los caseros frente a impagos; expropiar las viviendas vacías tiene más encuestados en contra (54,3 %) que a favor (40,0 %)<Cite id="cis-barometro-vivienda-2026" />.
 
 ### Septiembre y octubre de 2026: dos decretos derogados
 
