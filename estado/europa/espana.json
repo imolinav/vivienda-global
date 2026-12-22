@@ -1,17 +1,17 @@
 {
   "fallos": {
-    "boe": 76,
-    "dato:valor-tasado": 1,
-    "dato:valor-tasado-anual": 1,
-    "dato:valor-tasado-madrid": 1,
-    "dato:valor-tasado-cataluna": 1,
-    "dato:valor-tasado-balears": 1,
-    "dato:valor-tasado-canarias": 1,
-    "dato:valor-tasado-valenciana": 1,
-    "dato:valor-tasado-andalucia": 1,
-    "dato:valor-tasado-pais-vasco": 1,
-    "dato:valor-tasado-navarra": 1,
-    "dato:valor-tasado-extremadura": 1
+    "boe": 77,
+    "dato:valor-tasado": 2,
+    "dato:valor-tasado-anual": 2,
+    "dato:valor-tasado-madrid": 2,
+    "dato:valor-tasado-cataluna": 2,
+    "dato:valor-tasado-balears": 2,
+    "dato:valor-tasado-canarias": 2,
+    "dato:valor-tasado-valenciana": 2,
+    "dato:valor-tasado-andalucia": 2,
+    "dato:valor-tasado-pais-vasco": 2,
+    "dato:valor-tasado-navarra": 2,
+    "dato:valor-tasado-extremadura": 2
   },
   "boe": {
     "ultimaFecha": "desde_boe = 2026-09-28"
@@ -106,6 +106,7 @@
     "https://www.cis.es/avance-de-resultados": [
       "https://www.cis.es/es/estudios/barometro-de-noviembre-2026",
       "https://www.cis.es/es/estudios/barometro-de-octubre-2026",
+      "https://www.cis.es/es/estudios/barometro-de-vivienda-2026",
       "https://www.cis.es/es/estudios/barometro-de-septiembre-2026",
       "https://www.cis.es/es/estudios/barometro-de-julio-2026",
       "https://www.cis.es/es/estudios/barometro-de-junio-2026",
