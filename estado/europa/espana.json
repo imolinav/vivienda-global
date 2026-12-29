@@ -1,17 +1,17 @@
 {
   "fallos": {
-    "boe": 83,
-    "dato:valor-tasado": 8,
-    "dato:valor-tasado-anual": 8,
-    "dato:valor-tasado-madrid": 8,
-    "dato:valor-tasado-cataluna": 8,
-    "dato:valor-tasado-balears": 8,
-    "dato:valor-tasado-canarias": 8,
-    "dato:valor-tasado-valenciana": 8,
-    "dato:valor-tasado-andalucia": 8,
-    "dato:valor-tasado-pais-vasco": 8,
-    "dato:valor-tasado-navarra": 8,
-    "dato:valor-tasado-extremadura": 8
+    "boe": 84,
+    "dato:valor-tasado": 9,
+    "dato:valor-tasado-anual": 9,
+    "dato:valor-tasado-madrid": 9,
+    "dato:valor-tasado-cataluna": 9,
+    "dato:valor-tasado-balears": 9,
+    "dato:valor-tasado-canarias": 9,
+    "dato:valor-tasado-valenciana": 9,
+    "dato:valor-tasado-andalucia": 9,
+    "dato:valor-tasado-pais-vasco": 9,
+    "dato:valor-tasado-navarra": 9,
+    "dato:valor-tasado-extremadura": 9
   },
   "boe": {
     "ultimaFecha": "desde_boe = 2026-09-28"
