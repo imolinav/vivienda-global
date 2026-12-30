@@ -349,6 +349,7 @@ Candidatas a documentar:
 
 Cambios hechos por la actualización automática diaria, del más reciente al más antiguo.
 
+- 2026-12-30 · dato `ipc-anual`: 4,0 % (noviembre de 2026) → 3,5 % (diciembre de 2026). Fuente: `ine-ipc`.
 - 2026-12-22 · CIS, Barómetro de Vivienda 2026 (estudio 3532), publicado el 21/12/2026 · añadido un párrafo en «La vivienda en la agenda pública» con preocupación (51,6 % mucho, 35,4 % bastante), efecto personal (41,6 %), intervención del Estado (76,3 % / 18,8 %), más vivienda pública (91,4 %) y cuatro medidas. Fuentes nuevas `cis-barometro-vivienda-2026-ficha` y `cis-barometro-vivienda-2026`.
 - 2026-12-21 · CIS, barómetro de noviembre 2026 (estudio 3587) · sustituido el barómetro de octubre (3582) por el de noviembre en el resumen, en «La vivienda en la agenda pública» y en ocupación: la vivienda pasa del 55,7 % al 59,5 % de menciones y del 29,9 % al 33,3 % en primer lugar; detrás quedan ahora la crisis económica (24,7 %) y la calidad del empleo (23,9 %); «la ocupación de viviendas», del 0,5 % al 0,4 %. Fuente `cis-barometro-3582` sustituida por `cis-barometro-3587`.
 - 2026-12-18 · dato `hipotecas-numero`: 46.469 (septiembre de 2026) → 41.626 (octubre de 2026). Fuente: `ine-hipotecas`.
